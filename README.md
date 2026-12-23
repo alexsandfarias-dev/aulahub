@@ -1,4 +1,4 @@
-# AulaHub v0.1.1
+# AulaHub v0.2.0
 
 Plataforma educacional de conteúdos e planejamento acadêmico do Prof. Alexsander Farias.
 
@@ -11,6 +11,7 @@ Plataforma educacional de conteúdos e planejamento acadêmico do Prof. Alexsand
 - Reutilização de conteúdo entre turmas, com cronogramas e atividades próprios.
 - Exportação Markdown, impressão e PDF pelo navegador.
 - Persistência local e backup/restauração JSON com validação.
+- Núcleo Pedagógico: planos de ensino (base e por curso ou turma), unidades e tópicos ordenados, aulas vinculadas a tópicos, biblioteca de links e arquivos locais (até 10 MiB) e indicadores pedagógicos no painel.
 
 ## Acesso
 

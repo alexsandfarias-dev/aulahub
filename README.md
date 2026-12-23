@@ -1,4 +1,4 @@
-# AulaHub v0.1.0
+# AulaHub v0.1.1
 
 Plataforma educacional de conteúdos e planejamento acadêmico do Prof. Alexsander Farias.
 
@@ -23,3 +23,7 @@ O Studio usa o armazenamento do navegador. Guarde cópias dos backups em local s
 React, TypeScript, Vite, Tailwind CSS, React Router, Lucide e IndexedDB. Desenvolvimento orientado pelo SPECTION. Esta versão é estática e não exige autenticação remota.
 
 As licenças das dependências distribuídas estão em [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) e [TAILWIND_LICENSE.txt](TAILWIND_LICENSE.txt).
+
+## v0.1.1
+
+Correções de segurança em Zod e nas dependências de desenvolvimento, e aprimoramento do contraste dos botões nos modos claro e escuro. Funcionalidades da versão inicial preservadas.

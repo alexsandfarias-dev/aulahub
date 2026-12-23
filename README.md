@@ -1,2 +1,25 @@
-# aulahub
-Plataforma educacional de conteúdos e planejamento acadêmico
+# AulaHub v0.1.0
+
+Plataforma educacional de conteúdos e planejamento acadêmico do Prof. Alexsander Farias.
+
+## AulaHub Studio
+
+- Portal e painel acadêmico responsivos, com modos claro e escuro.
+- Gestão de semestres, disciplinas, turmas e carga horária.
+- Planejamento acadêmico previsto de 2027.1, com quatro disciplinas, sete turmas e 462 horas.
+- Editor de aulas com planejamento semanal, busca, filtros e indicadores de progresso.
+- Reutilização de conteúdo entre turmas, com cronogramas e atividades próprios.
+- Exportação Markdown, impressão e PDF pelo navegador.
+- Persistência local e backup/restauração JSON com validação.
+
+## Acesso
+
+Endereço de publicação previsto: https://alexsandfarias-dev.github.io/aulahub/
+
+O Studio usa o armazenamento do navegador. Guarde cópias dos backups em local seguro e evite registrar dados sensíveis de estudantes. Cada origem e perfil de navegador tem seus próprios dados; é possível importar um backup para transferir registros.
+
+## Tecnologia
+
+React, TypeScript, Vite, Tailwind CSS, React Router, Lucide e IndexedDB. Desenvolvimento orientado pelo SPECTION. Esta versão é estática e não exige autenticação remota.
+
+As licenças das dependências distribuídas estão em [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) e [TAILWIND_LICENSE.txt](TAILWIND_LICENSE.txt).

@@ -1,1 +1,0 @@
-import{t as e}from"./index-DoNM0ITD.js";async function t(){let[t,n]=await Promise.all([e(()=>import(`./pdf-B6WRkujM.js`),[]),e(()=>import(`./pdf.worker.min-DvF_s9DW.js`),[])]);return t.GlobalWorkerOptions.workerSrc=n.default,t}export{t as loadPdfjs};
